@@ -1,0 +1,5196 @@
+[
+    {
+        "0": [
+            [
+                1,
+                {
+                    "title": "Dummy crud app"
+                }
+            ]
+        ],
+        "_t": "a"
+    },
+    {
+        "0": {
+            "0": [
+                0
+            ],
+            "1": [
+                {
+                    "title": "Dummy crud app"
+                },
+                [
+                    [
+                        "Thinking",
+                        {
+                            "closed": false
+                        },
+                        [
+                            "p",
+                            {},
+                            [
+                                "text",
+                                {},
+                                "Let me plan a simple CRUD (Create,"
+                            ]
+                        ]
+                    ]
+                ]
+            ],
+            "_t": "a",
+            "_0": [
+                1,
+                0,
+                0
+            ]
+        },
+        "1": [
+            [
+                1,
+                {
+                    "title": "Dummy crud app"
+                }
+            ]
+        ],
+        "_t": "a"
+    },
+    [
+        [
+            0,
+            1,
+            0,
+            2,
+            2,
+            2,
+            " Read, Update, Delete) application. This will be a basic ap"
+        ],
+        9,
+        9
+    ],
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "2": {
+                        "2": {
+                            "2": [
+                                "Let me plan a simple CRUD (Create, Read, Update, Delete) application. This will be a basic app that allows users to manage items in a collection."
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                "Let me plan a simple CRUD (Create, Read, Update, Delete) application. This will be a basic ap",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "3": [
+                        [
+                            "p",
+                            {},
+                            [
+                                "text",
+                                {},
+                                "Projec"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "3": {
+                        "2": {
+                            "2": [
+                                "Project structure:"
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                "Projec",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "4": [
+                        [
+                            "ul",
+                            {
+                                "start": 1
+                            },
+                            [
+                                "li",
+                                {
+                                    "index": 1
+                                },
+                                [
+                                    "text",
+                                    {},
+                                    "Main page with a list of item"
+                                ]
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "4": {
+                        "2": {
+                            "2": {
+                                "2": [
+                                    "Main page with a list of items"
+                                ],
+                                "_t": "a",
+                                "_2": [
+                                    "Main page with a list of item",
+                                    0,
+                                    0
+                                ]
+                            },
+                            "_t": "a"
+                        },
+                        "3": [
+                            [
+                                "li",
+                                {
+                                    "index": 2
+                                },
+                                [
+                                    "text",
+                                    {},
+                                    "Form to add new items"
+                                ]
+                            ]
+                        ],
+                        "4": [
+                            [
+                                "li",
+                                {
+                                    "index": 3
+                                }
+                            ]
+                        ],
+                        "_t": "a"
+                    },
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "4": {
+                        "4": {
+                            "2": [
+                                [
+                                    "text",
+                                    {},
+                                    "Ability to edit existing items"
+                                ]
+                            ],
+                            "_t": "a"
+                        },
+                        "5": [
+                            [
+                                "li",
+                                {
+                                    "index": 4
+                                },
+                                [
+                                    "text",
+                                    {},
+                                    "Ability to delete item"
+                                ]
+                            ]
+                        ],
+                        "_t": "a"
+                    },
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "4": {
+                        "5": {
+                            "2": {
+                                "2": [
+                                    "Ability to delete items"
+                                ],
+                                "_t": "a",
+                                "_2": [
+                                    "Ability to delete item",
+                                    0,
+                                    0
+                                ]
+                            },
+                            "_t": "a"
+                        },
+                        "6": [
+                            [
+                                "li",
+                                {
+                                    "index": 5
+                                },
+                                [
+                                    "text",
+                                    {},
+                                    "Simple styling with Tailwind CSS"
+                                ]
+                            ]
+                        ],
+                        "_t": "a"
+                    },
+                    "5": [
+                        [
+                            "p",
+                            {},
+                            [
+                                "text",
+                                {},
+                                "I"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    [
+        [
+            0,
+            1,
+            0,
+            5,
+            2,
+            2,"\'ll use Next.js App Router with Server Components whe"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            0,
+            5,
+            2,
+            2,
+            "re appropriate, and Client Components for interactive elements. I"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            0,
+            5,
+            2,
+            2,"\'ll use shadcn/ui components for"
+        ],
+        9,
+        9
+    ],
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "5": {
+                        "2": {
+                            "2": ["I\'ll use Next.js App Router with Server Components where appropriate, and Client Components for interactive elements. I\'ll use shadcn/ui components for the UI elements."
+                            ],
+                            "_t": "a",
+                            "_2": ["I\'ll use Next.js App Router with Server Components where appropriate, and Client Components for interactive elements. I\'ll use shadcn/ui components for",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "6": [
+                        [
+                            "p",
+                            {},
+                            [
+                                "text",
+                                {},"For the data model, I\'ll crea"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    [
+        [
+            0,
+            1,
+            0,
+            6,
+            2,
+            2,
+            "te a simple \\"tasks\\" or \\"notes\\" applicatio"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            0,
+            6,
+            2,
+            2,"n since that\'s a straightforward example o"
+        ],
+        9,
+        9
+    ],
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "6": {
+                        "2": {
+                            "2": ["For the data model, I\'ll create a simple \\"tasks\\" or \\"notes\\" application since that\'s a straightforward example of CRUD functionality."
+                            ],
+                            "_t": "a",
+                            "_2": ["For the data model, I\'ll create a simple \\"tasks\\" or \\"notes\\" application since that\'s a straightforward example o",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "7": [
+                        [
+                            "p",
+                            {},
+                            [
+                                "text",
+                                {},
+                                "Components needed:\\n1."
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "7": {
+                        "2": {
+                            "2": [
+                                "Components needed:"
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                "Components needed:\\n1.",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "8": [
+                        [
+                            "ol",
+                            {
+                                "start": 1
+                            },
+                            [
+                                "li",
+                                {
+                                    "index": 1
+                                },
+                                [
+                                    "text",
+                                    {},
+                                    "Main page (app/page.tsx)"
+                                ]
+                            ],
+                            [
+                                "li",
+                                {
+                                    "index": 2
+                                },
+                                [
+                                    "text",
+                                    {},
+                                    "Crea"
+                                ]
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "8": {
+                        "3": {
+                            "2": {
+                                "2": [
+                                    "Create/Edit form component"
+                                ],
+                                "_t": "a",
+                                "_2": [
+                                    "Crea",
+                                    0,
+                                    0
+                                ]
+                            },
+                            "_t": "a"
+                        },
+                        "4": [
+                            [
+                                "li",
+                                {
+                                    "index": 3
+                                },
+                                [
+                                    "text",
+                                    {},
+                                    "Item list component"
+                                ]
+                            ]
+                        ],
+                        "5": [
+                            [
+                                "li",
+                                {
+                                    "index": 4
+                                }
+                            ]
+                        ],
+                        "_t": "a"
+                    },
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "8": {
+                        "5": {
+                            "2": [
+                                [
+                                    "text",
+                                    {},
+                                    "Item card component"
+                                ]
+                            ],
+                            "_t": "a"
+                        },
+                        "6": [
+                            [
+                                "li",
+                                {
+                                    "index": 5
+                                },
+                                [
+                                    "text",
+                                    {},
+                                    "Delete confirmation dialo"
+                                ]
+                            ]
+                        ],
+                        "_t": "a"
+                    },
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "8": {
+                        "6": {
+                            "2": {
+                                "2": [
+                                    "Delete confirmation dialog"
+                                ],
+                                "_t": "a",
+                                "_2": [
+                                    "Delete confirmation dialo",
+                                    0,
+                                    0
+                                ]
+                            },
+                            "_t": "a"
+                        },
+                        "_t": "a"
+                    },
+                    "9": [
+                        [
+                            "p",
+                            {},
+                            [
+                                "text",
+                                {},"I\'ll implement this with client-side state management sinc"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    [
+        [
+            0,
+            1,
+            0,
+            9,
+            2,
+            2,"e we\'re creating a dummy app without a real backend."
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            0,
+            9,
+            2,
+            2,
+            " In a real application, we would connect to a data"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            0,
+            9,
+            2,
+            2,
+            "base."
+        ],
+        9,
+        9
+    ],
+    {
+        "0": {
+            "1": {
+                "0": {
+                    "1": {
+                        "closed": [
+                            false,
+                            true
+                        ],
+                        "chars": [
+                            944
+                        ]
+                    },
+                    "_t": "a"
+                },
+                "1": [
+                    [
+                        "p",
+                        {},
+                        [
+                            "text",
+                            {},"I\'ll create a simple CRUD (Create, Read, Upda"
+                        ]
+                    ]
+                ],
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    [
+        [
+            0,
+            1,
+            1,
+            2,
+            2,
+            "te, Delete) application for managing tasks. This will demonstrate al"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            1,
+            2,
+            2,"l the basic operations you\'d need in a data management application."
+        ],
+        9,
+        9
+    ],
+    {
+        "0": {
+            "1": {
+                "2": [
+                    [
+                        "Codeblock",
+                        {
+                            "lang": "typescriptreact",
+                            "meta": {
+                                "type": "code-project",
+                                "id": "crud-app",
+                                "project": "crud-app"
+                            },
+                            "closed": false,
+                            "blockId": "b_Ye0YfEvjWkS"
+                        },
+                        "[V0_FILE]tsx:file=\\"app/page.tsx\\""
+                    ]
+                ],
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\nimport { TaskList }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/task-list\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { CreateTaskButton } from \\"@/components/create-task-button\\"\\n\\nexport default function Home()"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " {\\n  return (\\n    <div classNam"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e=\\"container mx-auto py-10\\">\\n      <di"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "v className=\\"flex justify-between items-center mb-8"],9,9],[[0,1,2,2,"\\">\\n        <h1 className=\\""],9,9],[[0,1,2,2,"text-3xl font-bold\\">Task Manager</h1"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            ">\\n        <CreateTaskButton />\\n     "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </div>\\n      <TaskList />\\n    </div>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  )\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n[V0_FILE]tsx:file=\\"components/task-list.tsx\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\"use client\\"\\n\\nimport { useState, useEffect }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"react\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { TaskCard } from \\"@/components/task-card\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Task } from \\"@/lib/types\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { useTaskStore }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/lib/store\\"\\n\\nexport function TaskList() {\\n  const { tasks }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " = useTaskStore()\\n  const [i"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "sLoading, setIsLoading] = useSta"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "te(true)\\n\\n  useEffect(() => {\\n    //"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " Simulate loading data\\n    const timer = setTimeout(() => {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n      setIsLoading(false)\\n    }, 1000"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            ")\\n    \\n    return () => clearTimeout(timer)"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  }, [])\\n\\n  if (isLoading) {\\n   "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " return (\\n      <div className=\\"space-y-4\\">"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n        {[...Array(3)].map((_,"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " i) => (\\n          <div key={"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "i} className=\\"h-24 bg-"],9,9],[[0,1,2,2,"muted animate-pulse rounded-lg\\" />\\n        )"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            ")}\\n      </div>\\n    )"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  }\\n\\n  if (tasks.length ==="
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " 0) {\\n    return (\\n     "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <div className=\\"text-center py-10"],9,9],[[0,1,2,2," border rounded-lg bg-muted/20"],9,9],[[0,1,2,2,"\\">\\n        <h3 className=\\""],9,9],[[0,1,2,2,"text-lg font-medium\\">No tasks yet</h3>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n        <p className=\\"text-muted-"],9,9],[[0,1,2,2,"foreground mt-1\\">Create a new task to get starte"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "d</p>\\n      </div>\\n    )"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  }\\n\\n  return (\\n   "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <div className=\\"space-y-4\\">"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n      {tasks.map((task) => (\\n        <TaskC"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "ard key={task.id} task={task}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " />\\n      ))}\\n    </div>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  )\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n[V0_FILE]tsx:file=\\"components/task-card.tsx\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\"use client\\"\\n\\nimport { useState }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"react\\"\\nimport { Task } from \\"@/lib/types\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { useTaskStore }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/lib/store\\"\\nimport { Card, CardContent, CardFooter }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/card\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Button }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/button\\"\\nimport { Badge }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/badge\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { EditTaskDialog } from \\"@/components/edit-task-dialog\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { DeleteTaskDialog }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/delete-task-dialog\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"import { CheckCircle, Clock, Edit, Trash2 } from \'lucide-react\'"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\ninterface TaskCardProps {\\n  task: Task\\n}\\n\\nexport functio"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "n TaskCard({ task }: TaskCardProps)"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " {\\n  const { toggleTaskStatus }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " = useTaskStore()\\n  const [sho"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "wEditDialog, setShowEditDialog] = useSta"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "te(false)\\n  const [showDeleteDialo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "g, setShowDeleteDialog] = useState(fals"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e)\\n\\n  return (\\n    <>\\n      <Card>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n        <CardContent className=\\"pt-6"],9,9],[[0,1,2,2,"\\">\\n          <div className=\\"flex items-star"],9,9],[[0,1,2,2,"t justify-between\\">\\n            <div className=\\"spac"],9,9],[[0,1,2,2,"e-y-1\\">\\n              <div className=\\"flex items-"],9,9],[[0,1,2,2,"center gap-2\\">\\n                <h3 className={"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "`font-medium text-lg ${task.completed ?"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2," \'line-through text-muted-foreground"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"\' : \'\'}`}>\\n                  {task.title}\\n               "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </h3>\\n                {task.comple"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "ted ? (\\n                  <Badge variant=\\"outline"],9,9],[[0,1,2,2,"\\" className=\\"bg-green-50 text-green-"],9,9],[[0,1,2,2,"700 border-green-200\\">\\n                   "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <CheckCircle className=\\"h-3 w-3"],9,9],[[0,1,2,2," mr-1\\" />\\n                    Complete"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "d\\n                  </Badge>\\n                ) : "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(\\n                  <Badge variant=\\"outline\\" classNam"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e=\\"bg-blue-50 text-blue-700 borde"],9,9],[[0,1,2,2,"r-blue-200\\">\\n                    <Clock"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " className=\\"h-3 w-3"],9,9],[[0,1,2,2," mr-1\\" />\\n                    In Progres"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "s\\n                  </Badge>\\n                )}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n              </div>\\n              <p className="
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\"text-muted-foreground\\">{task.description}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "</p>\\n            </div>\\n          </div>\\n       "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </CardContent>\\n        <CardFoote"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "r className=\\"flex justify-between border-t b"],9,9],[[0,1,2,2,"g-muted/20 py-3\\">"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n          <Button \\n            variant=\\"gho"],9,9],[[0,1,2,2,"st\\" \\n            size=\\"sm\\" \\n            onClick={() => togg"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "leTaskStatus(task.id)}\\n          >"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"\\n            {task.completed ? \'Mark"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2," as Incomplete\' : \'Mark as Comple"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"te\'}\\n          </Button>\\n          <di"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "v className=\\"flex gap-2\\">\\n            <Button \\n             "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " variant=\\"ghost\\" \\n              size=\\"i"],9,9],[[0,1,2,2,"con\\" \\n              onClick={() => setShowEdi"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "tDialog(true)}\\n            >\\n              <Edit className=\\"h-"],9,9],[[0,1,2,2,"4 w-4\\" />\\n           "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </Button>\\n            <Button \\n              variant=\\"ghost\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " \\n              size=\\"icon\\" \\n              onClick={()"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " => setShowDeleteDialog(true)}\\n           "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " >\\n              <Trash2 className="
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\"h-4 w-4\\" />\\n            </Butto"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "n>\\n          </div>\\n        </CardFooter>\\n     "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </Card>\\n\\n      <EditTaskDialog \\n        task={"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "task} \\n        open={showEditDialog}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " \\n        onOpenChange={setShowEdi"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "tDialog} \\n      />\\n      \\n      <DeleteTaskDialo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "g \\n        taskId={task."
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "id} \\n        open={showDeleteDialog} \\n        onOp"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "enChange={setShowDeleteDialog} \\n     "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " />\\n    </>\\n  )\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n[V0_FILE]tsx:file=\\"components/create-task-button.tsx\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\"use client\\"\\n\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { useState } from \\"react\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Button } from \\"@/components/ui/button\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"import { PlusCircle } from \'lucide-react\'"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\nimport { CreateTaskDialog }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/create-task-dialog\\"\\n\\nexport function CreateTaskButton() {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  const [showDialog, setShowDialog]"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " = useState(false)\\n  \\n  return "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(\\n    <>\\n      <Button onClick={() => setShowDialo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "g(true)}>\\n        <PlusCircle className="
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\"h-4 w-4 mr-2\\" />"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n        Add Task\\n      </Button>\\n     "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <CreateTaskDialog open={showDialog} onOp"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "enChange={setShowDialog} />\\n   "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </>\\n  )\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n[V0_FILE]tsx:file=\\"components/create-task-dialog.tsx\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\"use client\\"\\n\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { useState }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/dialog\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Button } from \\"@/components/ui/button\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Input } from \\"@/components/ui/input\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Label }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/label\\"\\nimport { Textarea }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/textarea\\"\\n\\ninterface CreateTaskDialogProps {\\n "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " open: boolean\\n  onOpenChange: "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(open: boolean) => void\\n}\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\nexport function CreateTaskDialog({ open, onOpenChang"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e }: CreateTaskDialogProps) {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  const { addTask } = useTaskStore()\\n "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " const [title, setTitle] = useState(\\"\\")"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  const [description, setDescription] ="
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " useState(\\"\\")\\n  const [isSubmitting, setIsSub"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "mitting] = useState(false)\\n\\n  con"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "st handleSubmit = (e: React.For"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "mEvent) => {\\n    e.preventDefault()"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    setIsSubmitting(true)"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    \\n    // Simulate API call\\n    setTimeout(()"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " => {\\n      addTask({\\n        tit"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "le,\\n        description,\\n      })\\n     "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " \\n      setTitle(\\"\\")\\n      setDescriptio"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "n(\\"\\")\\n      setIsSubmitting(false)"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n      onOpenChange(false)\\n   "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " }, 500)\\n  }\\n\\n  retur"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "n (\\n    <Dialog open={open} o"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "nOpenChange={onOpenChange}>\\n     "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <DialogContent className=\\"sm:max-w-"],9,9],[[0,1,2,2,"[
+                425px
+            ]\\">\\n        <DialogHeader>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n          <DialogTitle>Create New Task</DialogTitle>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n        </DialogHeader>\\n        <for"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "m onSubmit={handleSubmit}>\\n         "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <div className=\\"grid gap-4 py-4\\">"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n            <div className=\\"grid gap-2\\">\\n             "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <Label htmlFor=\\"title\\">Title</Labe"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "l>\\n              <Input\\n                id=\\"title"],9,9],[[0,1,2,2,"\\"\\n                value={title}\\n                onChange={(e) =>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " setTitle(e.target.value)}\\n                placeholde"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "r=\\"Task title\\"\\n                required\\n              />\\n           "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </div>\\n            <div className=\\"gr"],9,9],[[0,1,2,2,"id gap-2\\">\\n              <Label htmlFo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "r=\\"description\\">Description</Label>\\n             "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <Textarea\\n                id=\\"description\\"\\n               "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " value={description}\\n                onChange={(e)"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " => setDescription(e.target.value)}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n                placeholder=\\"Task description\\"\\n                row"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "s={3}\\n              />\\n            </di"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "v>\\n          </div>\\n          <Dialo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "gFooter>\\n            <Button type=\\"butto"],9,9],[[0,1,2,2,"n\\" variant=\\"outline\\" onClick={() => onOpenChange"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(false)}>\\n              Cancel\\n            </Butto"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "n>\\n            <Button type=\\"submit\\" disabled={!title || isSubmitting}>\\n              {i"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "sSubmitting ? \\"Creating...\\" : \\"Create Task"],9,9],[[0,1,2,2,"\\"}\\n            </Button>\\n          </Dialo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "gFooter>\\n        </form>\\n     "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </DialogContent>\\n    </Dialog>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  )\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n[V0_FILE]tsx:file=\\"components/edit-task-dialog.tsx\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\"use client\\"\\n\\nimport { useState, useEffect }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"react\\"\\nimport { useTaskStore }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/lib/store\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Task } from \\"@/lib/types\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/dialog\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Button } from \\"@/components/ui/button\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Input }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/input\\"\\nimport { Label }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/label\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Textarea }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/textarea\\"\\n\\ninterface EditTaskDialogProps {\\n  task: Task"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  open: boolean\\n  onOpenChang"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e: (open: boolean) => void\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\nexport function EditTaskDialog({ task, op"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "en, onOpenChange }: EditTaskDialo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "gProps) {\\n  const { updateTask }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " = useTaskStore()\\n  const [tit"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "le, setTitle] = useState(task.tit"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "le)\\n  const [description, setDescription]"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " = useState(task.description)\\n  con"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "st [isSubmitting, setIsSubmitting]"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " = useState(false)\\n\\n  useEffect(() => {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    if (open) {\\n      setTitle(task"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            ".title)\\n      setDescription(task."
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "description)\\n    }\\n  }, [op"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "en, task])\\n\\n  const handleSubmit ="
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " (e: React.FormEvent) => {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    e.preventDefault()\\n    setI"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "sSubmitting(true)\\n    \\n    //"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " Simulate API call\\n    setTimeout(() => {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n      updateTask(task.id, {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n        title,\\n        description,\\n      })\\n      \\n     "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " setIsSubmitting(false)\\n      o"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "nOpenChange(false)\\n    }, 500"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            ")\\n  }\\n\\n  return (\\n   "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <Dialog open={open} onOpenChange={"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "onOpenChange}>\\n      <DialogContent classNam"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e=\\"sm:max-w-[
+                425p"],9,9],[[0,1,2,2,"x
+            ]\\">\\n        <DialogHeader>\\n         "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <DialogTitle>Edit Task</DialogTitle>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n        </DialogHeader>\\n        <for"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "m onSubmit={handleSubmit}>\\n         "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <div className=\\"grid gap-4 py"],9,9],[[0,1,2,2,"-4\\">\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "r=\\"edit-title\\">Title</Label>\\n             "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <Input\\n                id=\\"edit-title"],9,9],[[0,1,2,2,"\\"\\n                value={title}\\n                onChange={("
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e) => setTitle(e.target.valu"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e)}\\n                placeholder=\\"Task title\\"\\n               "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " required\\n              />\\n            </div>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n            <div className=\\"grid gap-2\\">"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n              <Label htmlFor=\\"edit-descriptio"],9,9],[[0,1,2,2,"n\\">Description</Label>\\n              <Textare"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "a\\n                id=\\"edit-description\\"\\n               "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " value={description}\\n                onChange={(e)"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " => setDescription(e.target.value)}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n                placeholder=\\"Task description\\"\\n                row"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "s={3}\\n              />\\n            </di"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "v>\\n          </div>\\n          <Dialo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "gFooter>\\n            <Button type=\\"butto"],9,9],[[0,1,2,2,"n\\" variant=\\"outline\\" onClick={() => onOp"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "enChange(false)}>\\n              Cancel\\n           "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </Button>\\n            <Button type=\\"submi"],9,9],[[0,1,2,2,"t\\" disabled={!title || isSubmitting}>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n              {isSubmitting ? \\"Savin"],9,9],[[0,1,2,2,"g...\\" : \\"Save Changes\\"}\\n            </Butto"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "n>\\n          </DialogFooter>\\n       "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </form>\\n      </DialogContent>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    </Dialog>\\n  )\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n[V0_FILE]tsx:file=\\"components/delete-task-dialog.tsx\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\"use client\\"\\n\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { useState } from \\"react\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { useTaskStore } from \\"@/lib/store\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { \\n  AlertDialog,\\n  AlertDialogAction,\\n  AlertDialogCancel,\\n  AlertDialogContent,\\n  AlertDialogDescription,\\n  AlertDialogFooter,\\n  AlertDialogHeader,\\n  AlertDialogTitle\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/alert-dialog\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { Button }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " from \\"@/components/ui/button\\"\\n\\ninterface DeleteTaskDialogProps {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  taskId: string\\n  open: boolea"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "n\\n  onOpenChange: (open: boolea"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "n) => void\\n}\\n\\nexport function DeleteTask"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "Dialog({ taskId, open, onOpenChang"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e }: DeleteTaskDialogProps) {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  const { deleteTask } = useTaskStore()\\n  const ["
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "isDeleting, setIsDeleting] = useState"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(false)\\n\\n  const handleDelete = () =>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " {\\n    setIsDeleting(true)"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    \\n    // Simulate API cal"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "l\\n    setTimeout(() => {\\n      deleteTask"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(taskId)\\n      setIsDeleting(fals"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e)\\n      onOpenChange(false)"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    }, 500)\\n  }\\n\\n "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " return (\\n    <AlertDialog open={open} onOpenChange={"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "onOpenChange}>\\n      <AlertDialo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "gContent>\\n        <AlertDialogHeader>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n          <AlertDialogTitle>Are you sure?"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "</AlertDialogTitle>\\n          <Aler"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "tDialogDescription>\\n            This action cannot be undone."
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " This will permanently delete the task.\\n         "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </AlertDialogDescription>\\n        </AlertDi"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "alogHeader>\\n        <AlertDialogFooter>\\n         "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " <AlertDialogCancel>Cancel</AlertDialo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "gCancel>\\n          <Button \\n            variant="
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\"destructive\\" \\n            onClick={handleDele"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "te} \\n            disabled={isDeleting}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n          >\\n            {isDeleting ? "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\"Deleting...\\" : \\"Delete\\"}\\n         "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " </Button>\\n        </AlertDialogFoo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "ter>\\n      </AlertDialogContent>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    </AlertDialog>\\n  )\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n[V0_FILE]tsx:file=\\"components/ui/textarea.tsx\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\nimport * as React from \\"react\\"\\n\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { cn } from \\"@/lib/utils\\"\\n\\nexport interface TextareaProps\\n  extend"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "s React.TextareaHTMLAttributes<HTMLTextAreaElement> {}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\nconst Textarea = React.forwardRef<HTML"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "TextAreaElement, TextareaProps>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(\\n  ({ className, ...props }, ref) =>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " {\\n    return (\\n      <textare"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "a\\n        className={cn(\\n          \\"flex mi"],9,9],[[0,1,2,2,"n-h-[
+                80px
+            ] w-ful"],9,9],[[0,1,2,2,"l rounded-md border border-input bg-backgro"],9,9],[[0,1,2,2,"und px-3 py-2 text-s"],9,9],[[0,1,2,2,"m ring-offset-background placeholder:text-mu"],9,9],[[0,1,2,2,"ted-foreground focus-visible:outline-no"],9,9],[[0,1,2,2,"ne focus-visible:ring-2 focus-"],9,9],[[0,1,2,2,"visible:ring-ring focus-visible:rin"],9,9],[[0,1,2,2,"g-offset-2 disabled:cursor-no"],9,9],[[0,1,2,2,"t-allowed disabled:opacity-50\\",\\n         "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " className\\n        )}\\n        ref={ref}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n        {...props}\\n      />\\n   "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " )\\n  }\\n)\\nTextarea.displayNam"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "e = \\"Textarea\\"\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\nexport { Textarea }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n[V0_FILE]tsx:file=\\"lib/types.ts\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\nexport interface Task {\\n  id: string\\n  title: string\\n "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " description: string\\n  completed: boolean\\n "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " createdAt: Date\\n}\\n\\nexport interface Crea"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "teTaskInput {\\n  title: string\\n  description: string\\n}\\n\\nexport interface UpdateTaskInput {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n  title?: string\\n  description?: strin"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "g\\n  completed?: boolean\\n}"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n[V0_FILE]tsx:file=\\"lib/store.ts\\""
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n\\"use client\\"\\n\\n"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "import { create }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2," from \'zustand\'\\nimport { Task, CreateTaskInput, UpdateTaskInput }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2," from \'@/lib/types\'\\n\\ninterface TaskState {\\n  tasks: Task[]\\n  addTask: (inpu"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "t: CreateTaskInput) => void\\n  upda"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "teTask: (id: string, input: UpdateTaskInput) => vo"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "id\\n  deleteTask: (id: string)"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " => void\\n  toggleTaskStatus: ("
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "id: string) => void\\n}\\n\\n//"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " Sample initial data\\nconst initialTasks: Task[] ="
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2," [\\n  {\\n    id: \'1"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"\',\\n    title: \'Complete project propos"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"al\',\\n    description: \'Finish "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"the draft and send it to the team for review\',\\n    comple"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "ted: false,\\n    createdAt: ne"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "w Date(Date.now() - 86400000"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            ") // 1 day ago\\n  },\\n  {"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"\\n    id: \'2\',\\n    title: \'Weekly team meeting\',\\n    descriptio"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"n: \'Discuss project progress and "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"next steps\',\\n    completed: true,\\n    crea"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "tedAt: new Date(Date.now() -"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " 172800000) // 2 day"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "s ago\\n  },\\n  {\\n    "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"id: \'3\',\\n    title: "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"\'Research new technologies\',\\n    description: \'Look into ne"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,"w frameworks that could improve our workflow\',\\n    completed:"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " false,\\n    createdAt: new Da"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "te(Date.now() - 259200000"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            ") // 3 days ago\\n  }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n]\\n\\nexport const useTaskStore = crea"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "te<TaskState>((set) => ({\\n  task"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "s: initialTasks,\\n  \\n  addTask: "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(input) => set((state) => ({"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    tasks: [\\n      {\\n        id: Ma"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "th.random().toString(36).substring(2"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            ", 9),\\n        title: input."
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "title,\\n        description: input.description ||"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2," \'\',\\n        completed: false,\\n        c"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "reatedAt: new Date()\\n      },"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n      ...state.tasks\\n    ]\\n "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " })),\\n  \\n  updateTask: "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(id, input) => set((state) =>"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " ({\\n    tasks: state.tasks.ma"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "p((task) => \\n      task."
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "id === id \\n        ? { ...task, ...input }"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " \\n        : task\\n    )\\n "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " })),\\n  \\n  deleteTask: "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "(id) => set((state) => ({"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    tasks: state.tasks.filter((task"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            ") => task.id !== id)\\n "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " })),\\n  \\n  toggleTaskStatus:"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " (id) => set((state) => ({"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n    tasks: state.tasks.map((task) => \\n      task."
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "id === id \\n        ? { ...task,"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " completed: !task.completed } \\n       "
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            " : task\\n    )\\n  }))"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            2,
+            2,
+            "\\n}))"
+        ],
+        9,
+        9
+    ],
+    {
+        "0": {
+            "1": {
+                "2": {
+                    "1": {
+                        "closed": [
+                            false,
+                            true
+                        ],
+                        "source": [
+                            "[V0_FILE]typescriptreact:file=\\"app/page.tsx\\"\\nimport { TaskList } from \\"@/components/task-list\\"\\nimport { CreateTaskButton } from \\"@/components/create-task-button\\"\\n\\nexport default function Home() {\\n  return (\\n    <div className=\\"container mx-auto py-10\\">\\n      <div className=\\"flex justify-between items-center mb-8\\">\\n        <h1 className=\\"text-3xl font-bold\\">Task Manager</h1>\\n        <CreateTaskButton />\\n      </div>\\n      <TaskList />\\n    </div>\\n  )\\n}\\n[V0_FILE]typescriptreact:file=\\"components/task-list.tsx\\"\\n\\"use client\\"\\n\\nimport { useState, useEffect } from \\"react\\"\\nimport { TaskCard } from \\"@/components/task-card\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\n\\nexport function TaskList() {\\n  const { tasks } = useTaskStore()\\n  const [isLoading, setIsLoading] = useState(true)\\n\\n  useEffect(() => {\\n    // Simulate loading data\\n    const timer = setTimeout(() => {\\n      setIsLoading(false)\\n    }, 1000)\\n\\n    return () => clearTimeout(timer)\\n  }, [])\\n\\n  if (isLoading) {\\n    return (\\n      <div className=\\"space-y-4\\">\\n        {[...Array(3)].map((_, i) => (\\n          <div key={i} className=\\"h-24 bg-muted animate-pulse rounded-lg\\" />\\n        ))}\\n      </div>\\n    )\\n  }\\n\\n  if (tasks.length === 0) {\\n    return (\\n      <div className=\\"text-center py-10 border rounded-lg bg-muted/20\\">\\n        <h3 className=\\"text-lg font-medium\\">No tasks yet</h3>\\n        <p className=\\"text-muted-foreground mt-1\\">Create a new task to get started</p>\\n      </div>\\n    )\\n  }\\n\\n  return (\\n    <div className=\\"space-y-4\\">\\n      {tasks.map((task) => (\\n        <TaskCard key={task.id} task={task} />\\n      ))}\\n    </div>\\n  )\\n}\\n[V0_FILE]typescriptreact:file=\\"components/task-card.tsx\\"\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport type { Task } from \\"@/lib/types\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { Card, CardContent, CardFooter } from \\"@/components/ui/card\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { Badge } from \\"@/components/ui/badge\\"\\nimport { EditTaskDialog } from \\"@/components/edit-task-dialog\\"\\nimport { DeleteTaskDialog } from \\"@/components/delete-task-dialog\\"\\nimport { CheckCircle, Clock, Edit, Trash2 } from \\"lucide-react\\"\\n\\ninterface TaskCardProps {\\n  task: Task\\n}\\n\\nexport function TaskCard({ task }: TaskCardProps) {\\n  const { toggleTaskStatus } = useTaskStore()\\n  const [showEditDialog, setShowEditDialog] = useState(false)\\n  const [showDeleteDialog, setShowDeleteDialog] = useState(false)\\n\\n  return (\\n    <>\\n      <Card>\\n        <CardContent className=\\"pt-6\\">\\n          <div className=\\"flex items-start justify-between\\">\\n            <div className=\\"space-y-1\\">\\n              <div className=\\"flex items-center gap-2\\">\\n                <h3 className={`font-medium text-lg ${task.completed ? \\"line-through text-muted-foreground\\" : \\"\\"}`}>\\n                  {task.title}\\n                </h3>\\n                {task.completed ? (\\n                  <Badge variant=\\"outline\\" className=\\"bg-green-50 text-green-700 border-green-200\\">\\n                    <CheckCircle className=\\"h-3 w-3 mr-1\\" />\\n                    Completed\\n                  </Badge>\\n                ) : (\\n                  <Badge variant=\\"outline\\" className=\\"bg-blue-50 text-blue-700 border-blue-200\\">\\n                    <Clock className=\\"h-3 w-3 mr-1\\" />\\n                    In Progress\\n                  </Badge>\\n                )}\\n              </div>\\n              <p className=\\"text-muted-foreground\\">{task.description}</p>\\n            </div>\\n          </div>\\n        </CardContent>\\n        <CardFooter className=\\"flex justify-between border-t bg-muted/20 py-3\\">\\n          <Button variant=\\"ghost\\" size=\\"sm\\" onClick={() => toggleTaskStatus(task.id)}>\\n            {task.completed ? \\"Mark as Incomplete\\" : \\"Mark as Complete\\"}\\n          </Button>\\n          <div className=\\"flex gap-2\\">\\n            <Button variant=\\"ghost\\" size=\\"icon\\" onClick={() => setShowEditDialog(true)}>\\n              <Edit className=\\"h-4 w-4\\" />\\n            </Button>\\n            <Button variant=\\"ghost\\" size=\\"icon\\" onClick={() => setShowDeleteDialog(true)}>\\n              <Trash2 className=\\"h-4 w-4\\" />\\n            </Button>\\n          </div>\\n        </CardFooter>\\n      </Card>\\n\\n      <EditTaskDialog task={task} open={showEditDialog} onOpenChange={setShowEditDialog} />\\n\\n      <DeleteTaskDialog taskId={task.id} open={showDeleteDialog} onOpenChange={setShowDeleteDialog} />\\n    </>\\n  )\\n}\\n[V0_FILE]typescriptreact:file=\\"components/create-task-button.tsx\\"\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { PlusCircle } from \\"lucide-react\\"\\nimport { CreateTaskDialog } from \\"@/components/create-task-dialog\\"\\n\\nexport function CreateTaskButton() {\\n  const [showDialog, setShowDialog] = useState(false)\\n\\n  return (\\n    <>\\n      <Button onClick={() => setShowDialog(true)}>\\n        <PlusCircle className=\\"h-4 w-4 mr-2\\" />\\n        Add Task\\n      </Button>\\n      <CreateTaskDialog open={showDialog} onOpenChange={setShowDialog} />\\n    </>\\n  )\\n}\\n[V0_FILE]typescriptreact:file=\\"components/create-task-dialog.tsx\\"\\n\\"use client\\"\\n\\nimport type React from \\"react\\"\\n\\nimport { useState } from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from \\"@/components/ui/dialog\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { Input } from \\"@/components/ui/input\\"\\nimport { Label } from \\"@/components/ui/label\\"\\nimport { Textarea } from \\"@/components/ui/textarea\\"\\n\\ninterface CreateTaskDialogProps {\\n  open: boolean\\n  onOpenChange: (open: boolean) => void\\n}\\n\\nexport function CreateTaskDialog({ open, onOpenChange }: CreateTaskDialogProps) {\\n  const { addTask } = useTaskStore()\\n  const [title, setTitle] = useState(\\"\\")\\n  const [description, setDescription] = useState(\\"\\")\\n  const [isSubmitting, setIsSubmitting] = useState(false)\\n\\n  const handleSubmit = (e: React.FormEvent) => {\\n    e.preventDefault()\\n    setIsSubmitting(true)\\n\\n    // Simulate API call\\n    setTimeout(() => {\\n      addTask({\\n        title,\\n        description,\\n      })\\n\\n      setTitle(\\"\\")\\n      setDescription(\\"\\")\\n      setIsSubmitting(false)\\n      onOpenChange(false)\\n    }, 500)\\n  }\\n\\n  return (\\n    <Dialog open={open} onOpenChange={onOpenChange}>\\n      <DialogContent className=\\"sm:max-w-[
+                                425px
+                            ]\\">\\n        <DialogHeader>\\n          <DialogTitle>Create New Task</DialogTitle>\\n        </DialogHeader>\\n        <form onSubmit={handleSubmit}>\\n          <div className=\\"grid gap-4 py-4\\">\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"title\\">Title</Label>\\n              <Input\\n                id=\\"title\\"\\n                value={title}\\n                onChange={(e) => setTitle(e.target.value)}\\n                placeholder=\\"Task title\\"\\n                required\\n              />\\n            </div>\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"description\\">Description</Label>\\n              <Textarea\\n                id=\\"description\\"\\n                value={description}\\n                onChange={(e) => setDescription(e.target.value)}\\n                placeholder=\\"Task description\\"\\n                rows={3}\\n              />\\n            </div>\\n          </div>\\n          <DialogFooter>\\n            <Button type=\\"button\\" variant=\\"outline\\" onClick={() => onOpenChange(false)}>\\n              Cancel\\n            </Button>\\n            <Button type=\\"submit\\" disabled={!title || isSubmitting}>\\n              {isSubmitting ? \\"Creating...\\" : \\"Create Task\\"}\\n            </Button>\\n          </DialogFooter>\\n        </form>\\n      </DialogContent>\\n    </Dialog>\\n  )\\n}\\n[V0_FILE]typescriptreact:file=\\"components/edit-task-dialog.tsx\\"\\n\\"use client\\"\\n\\nimport type React from \\"react\\"\\n\\nimport { useState, useEffect } from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport type { Task } from \\"@/lib/types\\"\\nimport { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from \\"@/components/ui/dialog\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { Input } from \\"@/components/ui/input\\"\\nimport { Label } from \\"@/components/ui/label\\"\\nimport { Textarea } from \\"@/components/ui/textarea\\"\\n\\ninterface EditTaskDialogProps {\\n  task: Task\\n  open: boolean\\n  onOpenChange: (open: boolean) => void\\n}\\n\\nexport function EditTaskDialog({ task, open, onOpenChange }: EditTaskDialogProps) {\\n  const { updateTask } = useTaskStore()\\n  const [title, setTitle] = useState(task.title)\\n  const [description, setDescription] = useState(task.description)\\n  const [isSubmitting, setIsSubmitting] = useState(false)\\n\\n  useEffect(() => {\\n    if (open) {\\n      setTitle(task.title)\\n      setDescription(task.description)\\n    }\\n  }, [open, task])\\n\\n  const handleSubmit = (e: React.FormEvent) => {\\n    e.preventDefault()\\n    setIsSubmitting(true)\\n\\n    // Simulate API call\\n    setTimeout(() => {\\n      updateTask(task.id, {\\n        title,\\n        description,\\n      })\\n\\n      setIsSubmitting(false)\\n      onOpenChange(false)\\n    }, 500)\\n  }\\n\\n  return (\\n    <Dialog open={open} onOpenChange={onOpenChange}>\\n      <DialogContent className=\\"sm:max-w-[
+                                425px
+                            ]\\">\\n        <DialogHeader>\\n          <DialogTitle>Edit Task</DialogTitle>\\n        </DialogHeader>\\n        <form onSubmit={handleSubmit}>\\n          <div className=\\"grid gap-4 py-4\\">\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"edit-title\\">Title</Label>\\n              <Input\\n                id=\\"edit-title\\"\\n                value={title}\\n                onChange={(e) => setTitle(e.target.value)}\\n                placeholder=\\"Task title\\"\\n                required\\n              />\\n            </div>\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"edit-description\\">Description</Label>\\n              <Textarea\\n                id=\\"edit-description\\"\\n                value={description}\\n                onChange={(e) => setDescription(e.target.value)}\\n                placeholder=\\"Task description\\"\\n                rows={3}\\n              />\\n            </div>\\n          </div>\\n          <DialogFooter>\\n            <Button type=\\"button\\" variant=\\"outline\\" onClick={() => onOpenChange(false)}>\\n              Cancel\\n            </Button>\\n            <Button type=\\"submit\\" disabled={!title || isSubmitting}>\\n              {isSubmitting ? \\"Saving...\\" : \\"Save Changes\\"}\\n            </Button>\\n          </DialogFooter>\\n        </form>\\n      </DialogContent>\\n    </Dialog>\\n  )\\n}\\n[V0_FILE]typescriptreact:file=\\"components/delete-task-dialog.tsx\\"\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport {\\n  AlertDialog,\\n  AlertDialogCancel,\\n  AlertDialogContent,\\n  AlertDialogDescription,\\n  AlertDialogFooter,\\n  AlertDialogHeader,\\n  AlertDialogTitle,\\n} from \\"@/components/ui/alert-dialog\\"\\nimport { Button } from \\"@/components/ui/button\\"\\n\\ninterface DeleteTaskDialogProps {\\n  taskId: string\\n  open: boolean\\n  onOpenChange: (open: boolean) => void\\n}\\n\\nexport function DeleteTaskDialog({ taskId, open, onOpenChange }: DeleteTaskDialogProps) {\\n  const { deleteTask } = useTaskStore()\\n  const [isDeleting, setIsDeleting] = useState(false)\\n\\n  const handleDelete = () => {\\n    setIsDeleting(true)\\n\\n    // Simulate API call\\n    setTimeout(() => {\\n      deleteTask(taskId)\\n      setIsDeleting(false)\\n      onOpenChange(false)\\n    }, 500)\\n  }\\n\\n  return (\\n    <AlertDialog open={open} onOpenChange={onOpenChange}>\\n      <AlertDialogContent>\\n        <AlertDialogHeader>\\n          <AlertDialogTitle>Are you sure?</AlertDialogTitle>\\n          <AlertDialogDescription>\\n            This action cannot be undone. This will permanently delete the task.\\n          </AlertDialogDescription>\\n        </AlertDialogHeader>\\n        <AlertDialogFooter>\\n          <AlertDialogCancel>Cancel</AlertDialogCancel>\\n          <Button variant=\\"destructive\\" onClick={handleDelete} disabled={isDeleting}>\\n            {isDeleting ? \\"Deleting...\\" : \\"Delete\\"}\\n          </Button>\\n        </AlertDialogFooter>\\n      </AlertDialogContent>\\n    </AlertDialog>\\n  )\\n}\\n[V0_FILE]typescriptreact:file=\\"components/ui/textarea.tsx\\"\\nimport * as React from \\"react\\"\\n\\nimport { cn } from \\"@/lib/utils\\"\\n\\nexport interface TextareaProps extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {}\\n\\nconst Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(({ className, ...props }, ref) => {\\n  return (\\n    <textarea\\n      className={cn(\\n        \\"flex min-h-[
+                                80px
+                            ] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50\\",\\n        className,\\n      )}\\n      ref={ref}\\n      {...props}\\n    />\\n  )\\n})\\nTextarea.displayName = \\"Textarea\\"\\n\\nexport { Textarea }\\n[V0_FILE]typescriptreact:file=\\"lib/types.ts\\"\\nexport interface Task {\\n  id: string\\n  title: string\\n  description: string\\n  completed: boolean\\n  createdAt: Date\\n}\\n\\nexport interface CreateTaskInput {\\n  title: string\\n  description: string\\n}\\n\\nexport interface UpdateTaskInput {\\n  title?: string\\n  description?: string\\n  completed?: boolean\\n}\\n[V0_FILE]typescriptreact:file=\\"lib/store.ts\\"\\n\\"use client\\"\\n\\nimport { create } from \\"zustand\\"\\nimport type { Task, CreateTaskInput, UpdateTaskInput } from \\"@/lib/types\\"\\n\\ninterface TaskState {\\n  tasks: Task[]\\n  addTask: (input: CreateTaskInput) => void\\n  updateTask: (id: string, input: UpdateTaskInput) => void\\n  deleteTask: (id: string) => void\\n  toggleTaskStatus: (id: string) => void\\n}\\n\\n// Sample initial data\\nconst initialTasks: Task[] = [\\n  {\\n    id: \\"1\\",\\n    title: \\"Complete project proposal\\",\\n    description: \\"Finish the draft and send it to the team for review\\",\\n    completed: false,\\n    createdAt: new Date(Date.now() - 86400000), // 1 day ago\\n  },\\n  {\\n    id: \\"2\\",\\n    title: \\"Weekly team meeting\\",\\n    description: \\"Discuss project progress and next steps\\",\\n    completed: true,\\n    createdAt: new Date(Date.now() - 172800000), // 2 days ago\\n  },\\n  {\\n    id: \\"3\\",\\n    title: \\"Research new technologies\\",\\n    description: \\"Look into new frameworks that could improve our workflow\\",\\n    completed: false,\\n    createdAt: new Date(Date.now() - 259200000), // 3 days ago\\n  },\\n]\\n\\nexport const useTaskStore = create<TaskState>((set) => ({\\n  tasks: initialTasks,\\n\\n  addTask: (input) =>\\n    set((state) => ({\\n      tasks: [\\n        {\\n          id: Math.random().toString(36).substring(2, 9),\\n          title: input.title,\\n          description: input.description || \\"\\",\\n          completed: false,\\n          createdAt: new Date(),\\n        },\\n        ...state.tasks,\\n      ],\\n    })),\\n\\n  updateTask: (id, input) =>\\n    set((state) => ({\\n      tasks: state.tasks.map((task) => (task.id === id ? { ...task, ...input } : task)),\\n    })),\\n\\n  deleteTask: (id) =>\\n    set((state) => ({\\n      tasks: state.tasks.filter((task) => task.id !== id),\\n    })),\\n\\n  toggleTaskStatus: (id) =>\\n    set((state) => ({\\n      tasks: state.tasks.map((task) => (task.id === id ? { ...task, completed: !task.completed } : task)),\\n    })),\\n}))"
+                        ]
+                    },
+                    "_t": "a"
+                },
+                "3": [
+                    [
+                        "p",
+                        {},
+                        [
+                            "text",
+                            {},
+                            "This CRUD application allows you to:"
+                        ]
+                    ]
+                ],
+                "4": [
+                    [
+                        "ol",
+                        {
+                            "start": 1
+                        },
+                        [
+                            "li",
+                            {
+                                "index": 1
+                            },
+                            [
+                                "strong",
+                                {},
+                                [
+                                    "text",
+                                    {},
+                                    "Create"
+                                ]
+                            ],
+                            [
+                                "text",
+                                {},
+                                " new tasks with a title and description\\n2"
+                            ]
+                        ]
+                    ]
+                ],
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "2": {
+                    "2": [
+                        "[V0_FILE]tsx:file=\\"app/page.tsx\\" isEdit\\nimport { TaskList } from \\"@/components/task-list\\"\\nimport { CreateTaskButton } from \\"@/components/create-task-button\\"\\n\\nexport default function Home() {\\n  return (\\n    <div className=\\"container mx-auto py-10\\">\\n      <div className=\\"flex justify-between items-center mb-8\\">\\n        <h1 className=\\"text-3xl font-bold\\">Task Manager</h1>\\n        <CreateTaskButton />\\n      </div>\\n      <TaskList />\\n    </div>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/task-list.tsx\\" isEdit\\n\\"use client\\"\\n\\nimport { useState, useEffect } from \\"react\\"\\nimport { TaskCard } from \\"@/components/task-card\\"\\nimport { Task } from \\"@/lib/types\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\n\\nexport function TaskList() {\\n  const { tasks } = useTaskStore()\\n  const [isLoading, setIsLoading] = useState(true)\\n\\n  useEffect(() => {\\n    // Simulate loading data\\n    const timer = setTimeout(() => {\\n      setIsLoading(false)\\n    }, 1000)\\n    \\n    return () => clearTimeout(timer)\\n  }, [])\\n\\n  if (isLoading) {\\n    return (\\n      <div className=\\"space-y-4\\">\\n        {[...Array(3)].map((_, i) => (\\n          <div key={i} className=\\"h-24 bg-muted animate-pulse rounded-lg\\" />\\n        ))}\\n      </div>\\n    )\\n  }\\n\\n  if (tasks.length === 0) {\\n    return (\\n      <div className=\\"text-center py-10 border rounded-lg bg-muted/20\\">\\n        <h3 className=\\"text-lg font-medium\\">No tasks yet</h3>\\n        <p className=\\"text-muted-foreground mt-1\\">Create a new task to get started</p>\\n      </div>\\n    )\\n  }\\n\\n  return (\\n    <div className=\\"space-y-4\\">\\n      {tasks.map((task) => (\\n        <TaskCard key={task.id} task={task} />\\n      ))}\\n    </div>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/task-card.tsx\\" isEdit\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { Task } from \\"@/lib/types\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { Card, CardContent, CardFooter } from \\"@/components/ui/card\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { Badge } from \\"@/components/ui/badge\\"\\nimport { EditTaskDialog } from \\"@/components/edit-task-dialog\\"\\nimport { DeleteTaskDialog } from \\"@/components/delete-task-dialog\\"\\nimport { CheckCircle, Clock, Edit, Trash2 } from \'lucide-react\'\\n\\ninterface TaskCardProps {\\n  task: Task\\n}\\n\\nexport function TaskCard({ task }: TaskCardProps) {\\n  const { toggleTaskStatus } = useTaskStore()\\n  const [showEditDialog, setShowEditDialog] = useState(false)\\n  const [showDeleteDialog, setShowDeleteDialog] = useState(false)\\n\\n  return (\\n    <>\\n      <Card>\\n        <CardContent className=\\"pt-6\\">\\n          <div className=\\"flex items-start justify-between\\">\\n            <div className=\\"space-y-1\\">\\n              <div className=\\"flex items-center gap-2\\">\\n                <h3 className={`font-medium text-lg ${task.completed ? \'line-through text-muted-foreground\' : \'\'}`}>\\n                  {task.title}\\n                </h3>\\n                {task.completed ? (\\n                  <Badge variant=\\"outline\\" className=\\"bg-green-50 text-green-700 border-green-200\\">\\n                    <CheckCircle className=\\"h-3 w-3 mr-1\\" />\\n                    Completed\\n                  </Badge>\\n                ) : (\\n                  <Badge variant=\\"outline\\" className=\\"bg-blue-50 text-blue-700 border-blue-200\\">\\n                    <Clock className=\\"h-3 w-3 mr-1\\" />\\n                    In Progress\\n                  </Badge>\\n                )}\\n              </div>\\n              <p className=\\"text-muted-foreground\\">{task.description}</p>\\n            </div>\\n          </div>\\n        </CardContent>\\n        <CardFooter className=\\"flex justify-between border-t bg-muted/20 py-3\\">\\n          <Button \\n            variant=\\"ghost\\" \\n            size=\\"sm\\" \\n            onClick={() => toggleTaskStatus(task.id)}\\n          >\\n            {task.completed ? \'Mark as Incomplete\' : \'Mark as Complete\'}\\n          </Button>\\n          <div className=\\"flex gap-2\\">\\n            <Button \\n              variant=\\"ghost\\" \\n              size=\\"icon\\" \\n              onClick={() => setShowEditDialog(true)}\\n            >\\n              <Edit className=\\"h-4 w-4\\" />\\n            </Button>\\n            <Button \\n              variant=\\"ghost\\" \\n              size=\\"icon\\" \\n              onClick={() => setShowDeleteDialog(true)}\\n            >\\n              <Trash2 className=\\"h-4 w-4\\" />\\n            </Button>\\n          </div>\\n        </CardFooter>\\n      </Card>\\n\\n      <EditTaskDialog \\n        task={task} \\n        open={showEditDialog} \\n        onOpenChange={setShowEditDialog} \\n      />\\n      \\n      <DeleteTaskDialog \\n        taskId={task.id} \\n        open={showDeleteDialog} \\n        onOpenChange={setShowDeleteDialog} \\n      />\\n    </>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/create-task-button.tsx\\" isEdit\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { PlusCircle } from \'lucide-react\'\\nimport { CreateTaskDialog } from \\"@/components/create-task-dialog\\"\\n\\nexport function CreateTaskButton() {\\n  const [showDialog, setShowDialog] = useState(false)\\n  \\n  return (\\n    <>\\n      <Button onClick={() => setShowDialog(true)}>\\n        <PlusCircle className=\\"h-4 w-4 mr-2\\" />\\n        Add Task\\n      </Button>\\n      <CreateTaskDialog open={showDialog} onOpenChange={setShowDialog} />\\n    </>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/create-task-dialog.tsx\\" isEdit\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from \\"@/components/ui/dialog\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { Input } from \\"@/components/ui/input\\"\\nimport { Label } from \\"@/components/ui/label\\"\\nimport { Textarea } from \\"@/components/ui/textarea\\"\\n\\ninterface CreateTaskDialogProps {\\n  open: boolean\\n  onOpenChange: (open: boolean) => void\\n}\\n\\nexport function CreateTaskDialog({ open, onOpenChange }: CreateTaskDialogProps) {\\n  const { addTask } = useTaskStore()\\n  const [title, setTitle] = useState(\\"\\")\\n  const [description, setDescription] = useState(\\"\\")\\n  const [isSubmitting, setIsSubmitting] = useState(false)\\n\\n  const handleSubmit = (e: React.FormEvent) => {\\n    e.preventDefault()\\n    setIsSubmitting(true)\\n    \\n    // Simulate API call\\n    setTimeout(() => {\\n      addTask({\\n        title,\\n        description,\\n      })\\n      \\n      setTitle(\\"\\")\\n      setDescription(\\"\\")\\n      setIsSubmitting(false)\\n      onOpenChange(false)\\n    }, 500)\\n  }\\n\\n  return (\\n    <Dialog open={open} onOpenChange={onOpenChange}>\\n      <DialogContent className=\\"sm:max-w-[
+                            425px
+                        ]\\">\\n        <DialogHeader>\\n          <DialogTitle>Create New Task</DialogTitle>\\n        </DialogHeader>\\n        <form onSubmit={handleSubmit}>\\n          <div className=\\"grid gap-4 py-4\\">\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"title\\">Title</Label>\\n              <Input\\n                id=\\"title\\"\\n                value={title}\\n                onChange={(e) => setTitle(e.target.value)}\\n                placeholder=\\"Task title\\"\\n                required\\n              />\\n            </div>\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"description\\">Description</Label>\\n              <Textarea\\n                id=\\"description\\"\\n                value={description}\\n                onChange={(e) => setDescription(e.target.value)}\\n                placeholder=\\"Task description\\"\\n                rows={3}\\n              />\\n            </div>\\n          </div>\\n          <DialogFooter>\\n            <Button type=\\"button\\" variant=\\"outline\\" onClick={() => onOpenChange(false)}>\\n              Cancel\\n            </Button>\\n            <Button type=\\"submit\\" disabled={!title || isSubmitting}>\\n              {isSubmitting ? \\"Creating...\\" : \\"Create Task\\"}\\n            </Button>\\n          </DialogFooter>\\n        </form>\\n      </DialogContent>\\n    </Dialog>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/edit-task-dialog.tsx\\" isEdit\\n\\"use client\\"\\n\\nimport { useState, useEffect } from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { Task } from \\"@/lib/types\\"\\nimport { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from \\"@/components/ui/dialog\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { Input } from \\"@/components/ui/input\\"\\nimport { Label } from \\"@/components/ui/label\\"\\nimport { Textarea } from \\"@/components/ui/textarea\\"\\n\\ninterface EditTaskDialogProps {\\n  task: Task\\n  open: boolean\\n  onOpenChange: (open: boolean) => void\\n}\\n\\nexport function EditTaskDialog({ task, open, onOpenChange }: EditTaskDialogProps) {\\n  const { updateTask } = useTaskStore()\\n  const [title, setTitle] = useState(task.title)\\n  const [description, setDescription] = useState(task.description)\\n  const [isSubmitting, setIsSubmitting] = useState(false)\\n\\n  useEffect(() => {\\n    if (open) {\\n      setTitle(task.title)\\n      setDescription(task.description)\\n    }\\n  }, [open, task])\\n\\n  const handleSubmit = (e: React.FormEvent) => {\\n    e.preventDefault()\\n    setIsSubmitting(true)\\n    \\n    // Simulate API call\\n    setTimeout(() => {\\n      updateTask(task.id, {\\n        title,\\n        description,\\n      })\\n      \\n      setIsSubmitting(false)\\n      onOpenChange(false)\\n    }, 500)\\n  }\\n\\n  return (\\n    <Dialog open={open} onOpenChange={onOpenChange}>\\n      <DialogContent className=\\"sm:max-w-[
+                            425px
+                        ]\\">\\n        <DialogHeader>\\n          <DialogTitle>Edit Task</DialogTitle>\\n        </DialogHeader>\\n        <form onSubmit={handleSubmit}>\\n          <div className=\\"grid gap-4 py-4\\">\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"edit-title\\">Title</Label>\\n              <Input\\n                id=\\"edit-title\\"\\n                value={title}\\n                onChange={(e) => setTitle(e.target.value)}\\n                placeholder=\\"Task title\\"\\n                required\\n              />\\n            </div>\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"edit-description\\">Description</Label>\\n              <Textarea\\n                id=\\"edit-description\\"\\n                value={description}\\n                onChange={(e) => setDescription(e.target.value)}\\n                placeholder=\\"Task description\\"\\n                rows={3}\\n              />\\n            </div>\\n          </div>\\n          <DialogFooter>\\n            <Button type=\\"button\\" variant=\\"outline\\" onClick={() => onOpenChange(false)}>\\n              Cancel\\n            </Button>\\n            <Button type=\\"submit\\" disabled={!title || isSubmitting}>\\n              {isSubmitting ? \\"Saving...\\" : \\"Save Changes\\"}\\n            </Button>\\n          </DialogFooter>\\n        </form>\\n      </DialogContent>\\n    </Dialog>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/delete-task-dialog.tsx\\" isEdit\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { \\n  AlertDialog,\\n  AlertDialogAction,\\n  AlertDialogCancel,\\n  AlertDialogContent,\\n  AlertDialogDescription,\\n  AlertDialogFooter,\\n  AlertDialogHeader,\\n  AlertDialogTitle\\n} from \\"@/components/ui/alert-dialog\\"\\nimport { Button } from \\"@/components/ui/button\\"\\n\\ninterface DeleteTaskDialogProps {\\n  taskId: string\\n  open: boolean\\n  onOpenChange: (open: boolean) => void\\n}\\n\\nexport function DeleteTaskDialog({ taskId, open, onOpenChange }: DeleteTaskDialogProps) {\\n  const { deleteTask } = useTaskStore()\\n  const [isDeleting, setIsDeleting] = useState(false)\\n\\n  const handleDelete = () => {\\n    setIsDeleting(true)\\n    \\n    // Simulate API call\\n    setTimeout(() => {\\n      deleteTask(taskId)\\n      setIsDeleting(false)\\n      onOpenChange(false)\\n    }, 500)\\n  }\\n\\n  return (\\n    <AlertDialog open={open} onOpenChange={onOpenChange}>\\n      <AlertDialogContent>\\n        <AlertDialogHeader>\\n          <AlertDialogTitle>Are you sure?</AlertDialogTitle>\\n          <AlertDialogDescription>\\n            This action cannot be undone. This will permanently delete the task.\\n          </AlertDialogDescription>\\n        </AlertDialogHeader>\\n        <AlertDialogFooter>\\n          <AlertDialogCancel>Cancel</AlertDialogCancel>\\n          <Button \\n            variant=\\"destructive\\" \\n            onClick={handleDelete} \\n            disabled={isDeleting}\\n          >\\n            {isDeleting ? \\"Deleting...\\" : \\"Delete\\"}\\n          </Button>\\n        </AlertDialogFooter>\\n      </AlertDialogContent>\\n    </AlertDialog>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/ui/textarea.tsx\\" isEdit\\nimport * as React from \\"react\\"\\n\\nimport { cn } from \\"@/lib/utils\\"\\n\\nexport interface TextareaProps\\n  extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {}\\n\\nconst Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(\\n  ({ className, ...props }, ref) => {\\n    return (\\n      <textarea\\n        className={cn(\\n          \\"flex min-h-[
+                            80px
+                        ] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50\\",\\n          className\\n        )}\\n        ref={ref}\\n        {...props}\\n      />\\n    )\\n  }\\n)\\nTextarea.displayName = \\"Textarea\\"\\n\\nexport { Textarea }\\n[V0_FILE]tsx:file=\\"lib/types.ts\\" isEdit\\nexport interface Task {\\n  id: string\\n  title: string\\n  description: string\\n  completed: boolean\\n  createdAt: Date\\n}\\n\\nexport interface CreateTaskInput {\\n  title: string\\n  description: string\\n}\\n\\nexport interface UpdateTaskInput {\\n  title?: string\\n  description?: string\\n  completed?: boolean\\n}\\n[V0_FILE]tsx:file=\\"lib/store.ts\\" isEdit\\n\\"use client\\"\\n\\nimport { create } from \'zustand\'\\nimport { Task, CreateTaskInput, UpdateTaskInput } from \'@/lib/types\'\\n\\ninterface TaskState {\\n  tasks: Task[]\\n  addTask: (input: CreateTaskInput) => void\\n  updateTask: (id: string, input: UpdateTaskInput) => void\\n  deleteTask: (id: string) => void\\n  toggleTaskStatus: (id: string) => void\\n}\\n\\n// Sample initial data\\nconst initialTasks: Task[] = [\\n  {\\n    id: \'1\',\\n    title: \'Complete project proposal\',\\n    description: \'Finish the draft and send it to the team for review\',\\n    completed: false,\\n    createdAt: new Date(Date.now() - 86400000) // 1 day ago\\n  },\\n  {\\n    id: \'2\',\\n    title: \'Weekly team meeting\',\\n    description: \'Discuss project progress and next steps\',\\n    completed: true,\\n    createdAt: new Date(Date.now() - 172800000) // 2 days ago\\n  },\\n  {\\n    id: \'3\',\\n    title: \'Research new technologies\',\\n    description: \'Look into new frameworks that could improve our workflow\',\\n    completed: false,\\n    createdAt: new Date(Date.now() - 259200000) // 3 days ago\\n  }\\n]\\n\\nexport const useTaskStore = create<TaskState>((set) => ({\\n  tasks: initialTasks,\\n  \\n  addTask: (input) => set((state) => ({\\n    tasks: [\\n      {\\n        id: Math.random().toString(36).substring(2, 9),\\n        title: input.title,\\n        description: input.description || \'\',\\n        completed: false,\\n        createdAt: new Date()\\n      },\\n      ...state.tasks\\n    ]\\n  })),\\n  \\n  updateTask: (id, input) => set((state) => ({\\n    tasks: state.tasks.map((task) => \\n      task.id === id \\n        ? { ...task, ...input } \\n        : task\\n    )\\n  })),\\n  \\n  deleteTask: (id) => set((state) => ({\\n    tasks: state.tasks.filter((task) => task.id !== id)\\n  })),\\n  \\n  toggleTaskStatus: (id) => set((state) => ({\\n    tasks: state.tasks.map((task) => \\n      task.id === id \\n        ? { ...task, completed: !task.completed } \\n        : task\\n    )\\n  }))\\n}))"
+                    ],
+                    "_t": "a",
+                    "_2": [
+                        "[V0_FILE]tsx:file=\\"app/page.tsx\\"\\nimport { TaskList } from \\"@/components/task-list\\"\\nimport { CreateTaskButton } from \\"@/components/create-task-button\\"\\n\\nexport default function Home() {\\n  return (\\n    <div className=\\"container mx-auto py-10\\">\\n      <div className=\\"flex justify-between items-center mb-8\\">\\n        <h1 className=\\"text-3xl font-bold\\">Task Manager</h1>\\n        <CreateTaskButton />\\n      </div>\\n      <TaskList />\\n    </div>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/task-list.tsx\\"\\n\\"use client\\"\\n\\nimport { useState, useEffect } from \\"react\\"\\nimport { TaskCard } from \\"@/components/task-card\\"\\nimport { Task } from \\"@/lib/types\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\n\\nexport function TaskList() {\\n  const { tasks } = useTaskStore()\\n  const [isLoading, setIsLoading] = useState(true)\\n\\n  useEffect(() => {\\n    // Simulate loading data\\n    const timer = setTimeout(() => {\\n      setIsLoading(false)\\n    }, 1000)\\n    \\n    return () => clearTimeout(timer)\\n  }, [])\\n\\n  if (isLoading) {\\n    return (\\n      <div className=\\"space-y-4\\">\\n        {[...Array(3)].map((_, i) => (\\n          <div key={i} className=\\"h-24 bg-muted animate-pulse rounded-lg\\" />\\n        ))}\\n      </div>\\n    )\\n  }\\n\\n  if (tasks.length === 0) {\\n    return (\\n      <div className=\\"text-center py-10 border rounded-lg bg-muted/20\\">\\n        <h3 className=\\"text-lg font-medium\\">No tasks yet</h3>\\n        <p className=\\"text-muted-foreground mt-1\\">Create a new task to get started</p>\\n      </div>\\n    )\\n  }\\n\\n  return (\\n    <div className=\\"space-y-4\\">\\n      {tasks.map((task) => (\\n        <TaskCard key={task.id} task={task} />\\n      ))}\\n    </div>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/task-card.tsx\\"\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { Task } from \\"@/lib/types\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { Card, CardContent, CardFooter } from \\"@/components/ui/card\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { Badge } from \\"@/components/ui/badge\\"\\nimport { EditTaskDialog } from \\"@/components/edit-task-dialog\\"\\nimport { DeleteTaskDialog } from \\"@/components/delete-task-dialog\\"\\nimport { CheckCircle, Clock, Edit, Trash2 } from \'lucide-react\'\\n\\ninterface TaskCardProps {\\n  task: Task\\n}\\n\\nexport function TaskCard({ task }: TaskCardProps) {\\n  const { toggleTaskStatus } = useTaskStore()\\n  const [showEditDialog, setShowEditDialog] = useState(false)\\n  const [showDeleteDialog, setShowDeleteDialog] = useState(false)\\n\\n  return (\\n    <>\\n      <Card>\\n        <CardContent className=\\"pt-6\\">\\n          <div className=\\"flex items-start justify-between\\">\\n            <div className=\\"space-y-1\\">\\n              <div className=\\"flex items-center gap-2\\">\\n                <h3 className={`font-medium text-lg ${task.completed ? \'line-through text-muted-foreground\' : \'\'}`}>\\n                  {task.title}\\n                </h3>\\n                {task.completed ? (\\n                  <Badge variant=\\"outline\\" className=\\"bg-green-50 text-green-700 border-green-200\\">\\n                    <CheckCircle className=\\"h-3 w-3 mr-1\\" />\\n                    Completed\\n                  </Badge>\\n                ) : (\\n                  <Badge variant=\\"outline\\" className=\\"bg-blue-50 text-blue-700 border-blue-200\\">\\n                    <Clock className=\\"h-3 w-3 mr-1\\" />\\n                    In Progress\\n                  </Badge>\\n                )}\\n              </div>\\n              <p className=\\"text-muted-foreground\\">{task.description}</p>\\n            </div>\\n          </div>\\n        </CardContent>\\n        <CardFooter className=\\"flex justify-between border-t bg-muted/20 py-3\\">\\n          <Button \\n            variant=\\"ghost\\" \\n            size=\\"sm\\" \\n            onClick={() => toggleTaskStatus(task.id)}\\n          >\\n            {task.completed ? \'Mark as Incomplete\' : \'Mark as Complete\'}\\n          </Button>\\n          <div className=\\"flex gap-2\\">\\n            <Button \\n              variant=\\"ghost\\" \\n              size=\\"icon\\" \\n              onClick={() => setShowEditDialog(true)}\\n            >\\n              <Edit className=\\"h-4 w-4\\" />\\n            </Button>\\n            <Button \\n              variant=\\"ghost\\" \\n              size=\\"icon\\" \\n              onClick={() => setShowDeleteDialog(true)}\\n            >\\n              <Trash2 className=\\"h-4 w-4\\" />\\n            </Button>\\n          </div>\\n        </CardFooter>\\n      </Card>\\n\\n      <EditTaskDialog \\n        task={task} \\n        open={showEditDialog} \\n        onOpenChange={setShowEditDialog} \\n      />\\n      \\n      <DeleteTaskDialog \\n        taskId={task.id} \\n        open={showDeleteDialog} \\n        onOpenChange={setShowDeleteDialog} \\n      />\\n    </>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/create-task-button.tsx\\"\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { PlusCircle } from \'lucide-react\'\\nimport { CreateTaskDialog } from \\"@/components/create-task-dialog\\"\\n\\nexport function CreateTaskButton() {\\n  const [showDialog, setShowDialog] = useState(false)\\n  \\n  return (\\n    <>\\n      <Button onClick={() => setShowDialog(true)}>\\n        <PlusCircle className=\\"h-4 w-4 mr-2\\" />\\n        Add Task\\n      </Button>\\n      <CreateTaskDialog open={showDialog} onOpenChange={setShowDialog} />\\n    </>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/create-task-dialog.tsx\\"\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from \\"@/components/ui/dialog\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { Input } from \\"@/components/ui/input\\"\\nimport { Label } from \\"@/components/ui/label\\"\\nimport { Textarea } from \\"@/components/ui/textarea\\"\\n\\ninterface CreateTaskDialogProps {\\n  open: boolean\\n  onOpenChange: (open: boolean) => void\\n}\\n\\nexport function CreateTaskDialog({ open, onOpenChange }: CreateTaskDialogProps) {\\n  const { addTask } = useTaskStore()\\n  const [title, setTitle] = useState(\\"\\")\\n  const [description, setDescription] = useState(\\"\\")\\n  const [isSubmitting, setIsSubmitting] = useState(false)\\n\\n  const handleSubmit = (e: React.FormEvent) => {\\n    e.preventDefault()\\n    setIsSubmitting(true)\\n    \\n    // Simulate API call\\n    setTimeout(() => {\\n      addTask({\\n        title,\\n        description,\\n      })\\n      \\n      setTitle(\\"\\")\\n      setDescription(\\"\\")\\n      setIsSubmitting(false)\\n      onOpenChange(false)\\n    }, 500)\\n  }\\n\\n  return (\\n    <Dialog open={open} onOpenChange={onOpenChange}>\\n      <DialogContent className=\\"sm:max-w-[
+                            425px
+                        ]\\">\\n        <DialogHeader>\\n          <DialogTitle>Create New Task</DialogTitle>\\n        </DialogHeader>\\n        <form onSubmit={handleSubmit}>\\n          <div className=\\"grid gap-4 py-4\\">\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"title\\">Title</Label>\\n              <Input\\n                id=\\"title\\"\\n                value={title}\\n                onChange={(e) => setTitle(e.target.value)}\\n                placeholder=\\"Task title\\"\\n                required\\n              />\\n            </div>\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"description\\">Description</Label>\\n              <Textarea\\n                id=\\"description\\"\\n                value={description}\\n                onChange={(e) => setDescription(e.target.value)}\\n                placeholder=\\"Task description\\"\\n                rows={3}\\n              />\\n            </div>\\n          </div>\\n          <DialogFooter>\\n            <Button type=\\"button\\" variant=\\"outline\\" onClick={() => onOpenChange(false)}>\\n              Cancel\\n            </Button>\\n            <Button type=\\"submit\\" disabled={!title || isSubmitting}>\\n              {isSubmitting ? \\"Creating...\\" : \\"Create Task\\"}\\n            </Button>\\n          </DialogFooter>\\n        </form>\\n      </DialogContent>\\n    </Dialog>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/edit-task-dialog.tsx\\"\\n\\"use client\\"\\n\\nimport { useState, useEffect } from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { Task } from \\"@/lib/types\\"\\nimport { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from \\"@/components/ui/dialog\\"\\nimport { Button } from \\"@/components/ui/button\\"\\nimport { Input } from \\"@/components/ui/input\\"\\nimport { Label } from \\"@/components/ui/label\\"\\nimport { Textarea } from \\"@/components/ui/textarea\\"\\n\\ninterface EditTaskDialogProps {\\n  task: Task\\n  open: boolean\\n  onOpenChange: (open: boolean) => void\\n}\\n\\nexport function EditTaskDialog({ task, open, onOpenChange }: EditTaskDialogProps) {\\n  const { updateTask } = useTaskStore()\\n  const [title, setTitle] = useState(task.title)\\n  const [description, setDescription] = useState(task.description)\\n  const [isSubmitting, setIsSubmitting] = useState(false)\\n\\n  useEffect(() => {\\n    if (open) {\\n      setTitle(task.title)\\n      setDescription(task.description)\\n    }\\n  }, [open, task])\\n\\n  const handleSubmit = (e: React.FormEvent) => {\\n    e.preventDefault()\\n    setIsSubmitting(true)\\n    \\n    // Simulate API call\\n    setTimeout(() => {\\n      updateTask(task.id, {\\n        title,\\n        description,\\n      })\\n      \\n      setIsSubmitting(false)\\n      onOpenChange(false)\\n    }, 500)\\n  }\\n\\n  return (\\n    <Dialog open={open} onOpenChange={onOpenChange}>\\n      <DialogContent className=\\"sm:max-w-[
+                            425px
+                        ]\\">\\n        <DialogHeader>\\n          <DialogTitle>Edit Task</DialogTitle>\\n        </DialogHeader>\\n        <form onSubmit={handleSubmit}>\\n          <div className=\\"grid gap-4 py-4\\">\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"edit-title\\">Title</Label>\\n              <Input\\n                id=\\"edit-title\\"\\n                value={title}\\n                onChange={(e) => setTitle(e.target.value)}\\n                placeholder=\\"Task title\\"\\n                required\\n              />\\n            </div>\\n            <div className=\\"grid gap-2\\">\\n              <Label htmlFor=\\"edit-description\\">Description</Label>\\n              <Textarea\\n                id=\\"edit-description\\"\\n                value={description}\\n                onChange={(e) => setDescription(e.target.value)}\\n                placeholder=\\"Task description\\"\\n                rows={3}\\n              />\\n            </div>\\n          </div>\\n          <DialogFooter>\\n            <Button type=\\"button\\" variant=\\"outline\\" onClick={() => onOpenChange(false)}>\\n              Cancel\\n            </Button>\\n            <Button type=\\"submit\\" disabled={!title || isSubmitting}>\\n              {isSubmitting ? \\"Saving...\\" : \\"Save Changes\\"}\\n            </Button>\\n          </DialogFooter>\\n        </form>\\n      </DialogContent>\\n    </Dialog>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/delete-task-dialog.tsx\\"\\n\\"use client\\"\\n\\nimport { useState } from \\"react\\"\\nimport { useTaskStore } from \\"@/lib/store\\"\\nimport { \\n  AlertDialog,\\n  AlertDialogAction,\\n  AlertDialogCancel,\\n  AlertDialogContent,\\n  AlertDialogDescription,\\n  AlertDialogFooter,\\n  AlertDialogHeader,\\n  AlertDialogTitle\\n} from \\"@/components/ui/alert-dialog\\"\\nimport { Button } from \\"@/components/ui/button\\"\\n\\ninterface DeleteTaskDialogProps {\\n  taskId: string\\n  open: boolean\\n  onOpenChange: (open: boolean) => void\\n}\\n\\nexport function DeleteTaskDialog({ taskId, open, onOpenChange }: DeleteTaskDialogProps) {\\n  const { deleteTask } = useTaskStore()\\n  const [isDeleting, setIsDeleting] = useState(false)\\n\\n  const handleDelete = () => {\\n    setIsDeleting(true)\\n    \\n    // Simulate API call\\n    setTimeout(() => {\\n      deleteTask(taskId)\\n      setIsDeleting(false)\\n      onOpenChange(false)\\n    }, 500)\\n  }\\n\\n  return (\\n    <AlertDialog open={open} onOpenChange={onOpenChange}>\\n      <AlertDialogContent>\\n        <AlertDialogHeader>\\n          <AlertDialogTitle>Are you sure?</AlertDialogTitle>\\n          <AlertDialogDescription>\\n            This action cannot be undone. This will permanently delete the task.\\n          </AlertDialogDescription>\\n        </AlertDialogHeader>\\n        <AlertDialogFooter>\\n          <AlertDialogCancel>Cancel</AlertDialogCancel>\\n          <Button \\n            variant=\\"destructive\\" \\n            onClick={handleDelete} \\n            disabled={isDeleting}\\n          >\\n            {isDeleting ? \\"Deleting...\\" : \\"Delete\\"}\\n          </Button>\\n        </AlertDialogFooter>\\n      </AlertDialogContent>\\n    </AlertDialog>\\n  )\\n}\\n[V0_FILE]tsx:file=\\"components/ui/textarea.tsx\\"\\nimport * as React from \\"react\\"\\n\\nimport { cn } from \\"@/lib/utils\\"\\n\\nexport interface TextareaProps\\n  extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {}\\n\\nconst Textarea = React.forwardRef<HTMLTextAreaElement, TextareaProps>(\\n  ({ className, ...props }, ref) => {\\n    return (\\n      <textarea\\n        className={cn(\\n          \\"flex min-h-[
+                            80px
+                        ] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50\\",\\n          className\\n        )}\\n        ref={ref}\\n        {...props}\\n      />\\n    )\\n  }\\n)\\nTextarea.displayName = \\"Textarea\\"\\n\\nexport { Textarea }\\n[V0_FILE]tsx:file=\\"lib/types.ts\\"\\nexport interface Task {\\n  id: string\\n  title: string\\n  description: string\\n  completed: boolean\\n  createdAt: Date\\n}\\n\\nexport interface CreateTaskInput {\\n  title: string\\n  description: string\\n}\\n\\nexport interface UpdateTaskInput {\\n  title?: string\\n  description?: string\\n  completed?: boolean\\n}\\n[V0_FILE]tsx:file=\\"lib/store.ts\\"\\n\\"use client\\"\\n\\nimport { create } from \'zustand\'\\nimport { Task, CreateTaskInput, UpdateTaskInput } from \'@/lib/types\'\\n\\ninterface TaskState {\\n  tasks: Task[]\\n  addTask: (input: CreateTaskInput) => void\\n  updateTask: (id: string, input: UpdateTaskInput) => void\\n  deleteTask: (id: string) => void\\n  toggleTaskStatus: (id: string) => void\\n}\\n\\n// Sample initial data\\nconst initialTasks: Task[] = [\\n  {\\n    id: \'1\',\\n    title: \'Complete project proposal\',\\n    description: \'Finish the draft and send it to the team for review\',\\n    completed: false,\\n    createdAt: new Date(Date.now() - 86400000) // 1 day ago\\n  },\\n  {\\n    id: \'2\',\\n    title: \'Weekly team meeting\',\\n    description: \'Discuss project progress and next steps\',\\n    completed: true,\\n    createdAt: new Date(Date.now() - 172800000) // 2 days ago\\n  },\\n  {\\n    id: \'3\',\\n    title: \'Research new technologies\',\\n    description: \'Look into new frameworks that could improve our workflow\',\\n    completed: false,\\n    createdAt: new Date(Date.now() - 259200000) // 3 days ago\\n  }\\n]\\n\\nexport const useTaskStore = create<TaskState>((set) => ({\\n  tasks: initialTasks,\\n  \\n  addTask: (input) => set((state) => ({\\n    tasks: [\\n      {\\n        id: Math.random().toString(36).substring(2, 9),\\n        title: input.title,\\n        description: input.description || \'\',\\n        completed: false,\\n        createdAt: new Date()\\n      },\\n      ...state.tasks\\n    ]\\n  })),\\n  \\n  updateTask: (id, input) => set((state) => ({\\n    tasks: state.tasks.map((task) => \\n      task.id === id \\n        ? { ...task, ...input } \\n        : task\\n    )\\n  })),\\n  \\n  deleteTask: (id) => set((state) => ({\\n    tasks: state.tasks.filter((task) => task.id !== id)\\n  })),\\n  \\n  toggleTaskStatus: (id) => set((state) => ({\\n    tasks: state.tasks.map((task) => \\n      task.id === id \\n        ? { ...task, completed: !task.completed } \\n        : task\\n    )\\n  }))\\n}))",
+                        0,
+                        0
+                    ]
+                },
+                "4": {
+                    "2": {
+                        "3": {
+                            "2": [
+                                " new tasks with a title and description"
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                " new tasks with a title and description\\n2",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "3": [
+                        [
+                            "li",
+                            {
+                                "index": 2
+                            },
+                            [
+                                "strong",
+                                {},
+                                [
+                                    "text",
+                                    {},
+                                    "Read"
+                                ]
+                            ],
+                            [
+                                "text",
+                                {},
+                                " the list of tasks with their details"
+                            ]
+                        ]
+                    ],
+                    "4": [
+                        [
+                            "li",
+                            {
+                                "index": 3
+                            },
+                            [
+                                "strong",
+                                {},
+                                [
+                                    "text",
+                                    {},
+                                    "Update"
+                                ]
+                            ],
+                            [
+                                "text",
+                                {},
+                                " existing tasks by editing their title and descriptio"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "4": {
+                    "4": {
+                        "3": {
+                            "2": [
+                                " existing tasks by editing their title and description"
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                " existing tasks by editing their title and descriptio",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "5": [
+                        [
+                            "li",
+                            {
+                                "index": 4
+                            },
+                            [
+                                "strong",
+                                {},
+                                [
+                                    "text",
+                                    {},
+                                    "Delete"
+                                ]
+                            ],
+                            [
+                                "text",
+                                {},
+                                " tasks you no longer nee"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "4": {
+                    "5": {
+                        "3": {
+                            "2": [
+                                " tasks you no longer need"
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                " tasks you no longer nee",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "6": [
+                        [
+                            "li",
+                            {
+                                "index": 5
+                            },
+                            [
+                                "strong",
+                                {},
+                                [
+                                    "text",
+                                    {},
+                                    "Toggle"
+                                ]
+                            ],
+                            [
+                                "text",
+                                {},
+                                " the completion status of task"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "4": {
+                    "6": {
+                        "3": {
+                            "2": [
+                                " the completion status of tasks"
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                " the completion status of task",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "_t": "a"
+                },
+                "5": [
+                    [
+                        "p",
+                        {},
+                        [
+                            "text",
+                            {},
+                            "The app uses client-side state management with Zustand t"
+                        ]
+                    ]
+                ],
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    [
+        [
+            0,
+            1,
+            5,
+            2,
+            2,
+            "o store and manipulate the task data. In a real applicatio"
+        ],
+        9,
+        9
+    ],
+    [
+        [
+            0,
+            1,
+            5,
+            2,
+            2,
+            "n, you would connect this to a backend API"
+        ],
+        9,
+        9
+    ],
+    {
+        "0": {
+            "1": {
+                "5": {
+                    "2": {
+                        "2": [
+                            "The app uses client-side state management with Zustand to store and manipulate the task data. In a real application, you would connect this to a backend API or database."
+                        ],
+                        "_t": "a",
+                        "_2": [
+                            "The app uses client-side state management with Zustand to store and manipulate the task data. In a real application, you would connect this to a backend API",
+                            0,
+                            0
+                        ]
+                    },
+                    "_t": "a"
+                },
+                "6": [
+                    [
+                        "h3",
+                        {},
+                        [
+                            "text",
+                            {},
+                            "Key Features:"
+                        ]
+                    ]
+                ],
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "7": [
+                    [
+                        "ul",
+                        {
+                            "start": 1
+                        },
+                        [
+                            "li",
+                            {
+                                "index": 1
+                            },
+                            [
+                                "text",
+                                {},
+                                "Clean, responsive UI using shadcn/ui component"
+                            ]
+                        ]
+                    ]
+                ],
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "7": {
+                    "2": {
+                        "2": {
+                            "2": [
+                                "Clean, responsive UI using shadcn/ui components"
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                "Clean, responsive UI using shadcn/ui component",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "3": [
+                        [
+                            "li",
+                            {
+                                "index": 2
+                            },
+                            [
+                                "text",
+                                {},
+                                "Loading states and empty states"
+                            ]
+                        ]
+                    ],
+                    "4": [
+                        [
+                            "li",
+                            {
+                                "index": 3
+                            },
+                            [
+                                "text",
+                                {},
+                                "Confirmatio"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "7": {
+                    "4": {
+                        "2": {
+                            "2": [
+                                "Confirmation dialogs for destructive actions"
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                "Confirmatio",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "5": [
+                        [
+                            "li",
+                            {
+                                "index": 4
+                            },
+                            [
+                                "text",
+                                {},
+                                "Status indicators for task completio"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "0": {
+            "1": {
+                "7": {
+                    "5": {
+                        "2": {
+                            "2": [
+                                "Status indicators for task completion"
+                            ],
+                            "_t": "a",
+                            "_2": [
+                                "Status indicators for task completio",
+                                0,
+                                0
+                            ]
+                        },
+                        "_t": "a"
+                    },
+                    "6": [
+                        [
+                            "li",
+                            {
+                                "index": 5
+                            },
+                            [
+                                "text",
+                                {},
+                                "Client-side validation"
+                            ]
+                        ]
+                    ],
+                    "_t": "a"
+                },
+                "8": [
+                    [
+                        "p",
+                        {},
+                        [
+                            "text",
+                            {},
+                            "Try it out by"
+                        ]
+                    ]
+                ],
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    [
+        [
+            0,
+            1,
+            8,
+            2,
+            2,
+            " adding, editing, and deleting tasks!"
+        ],
+        9,
+        9
+    ],
+    {
+        "0": {
+            "1": {
+                "9": [
+                    [
+                        "Actions",
+                        {},
+                        [
+                            "Action",
+                            {
+                                "name": "Add database integration",
+                                "description": "Connect the app to a real database like Supabase or MongoDB"
+                            }
+                        ],
+                        [
+                            "Action",
+                            {
+                                "name": "Add authentication",
+                                "description": "Implement user authentication to make tasks user-specific"
+                            }
+                        ],
+                        [
+                            "Action",
+                            {
+                                "name": "Add filtering and sorting",
+                                "description": "Add the ability to filter and sort tasks by status, date, etc."
+                            }
+                        ],
+                        [
+                            "Action",
+                            {
+                                "name": "Add due dates",
+                                "description": "Implement due dates for tasks with calendar selection"
+                            }
+                        ],
+                        [
+                            "Action",
+                            {
+                                "name": "Add categories/tags",
+                                "description": "Add the ability to categorize tasks with tags or categories"
+                            }
+                        ]
+                    ]
+                ],
+                "_t": "a"
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    },
+    {
+        "1": {
+            "1": {
+                "finishReason": [
+                    "stop"
+                ]
+            },
+            "_t": "a"
+        },
+        "_t": "a"
+    }
+]
