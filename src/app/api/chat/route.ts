@@ -23,6 +23,14 @@ function errorHandler({ error }: { error: unknown }) {
   console.error("Error in streamText", error);
 }
 
+function preparePrompt () {
+  return [
+    SYSTEM_PROMPT,
+    `Here's list of all the fluent files in fluent project. Don't put generated files in 'src/fluent/generated' folder`,
+    createFluentFilesPaths(),
+  ].join("\n")
+}
+
 export async function POST(req: Request) {
   const { messages, tools } = await req.json();
 
@@ -30,11 +38,7 @@ export async function POST(req: Request) {
     model: openai.responses("gpt-4o"),
     messages,
     // forward system prompt and tools from the frontend
-    system: [
-      SYSTEM_PROMPT,
-      `Here's list of all the fluent files in fluent project`,
-      createFluentFilesPaths(),
-    ].join("\n"),
+    system: preparePrompt(),
     tools: {
       generateCode: GenerateCodeTool,
       buildCode: BuildCodeTool,
