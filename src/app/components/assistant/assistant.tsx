@@ -3,6 +3,8 @@
 import { Thread } from "@/components/assistant-ui/thread";
 import { Button } from "@/components/ui/button";
 import { ResizablePanel } from "@/components/ui/resizable";
+import { getQueryClient } from "@/rq/get-query-client";
+import { PROJECT_KEYS } from "@/rq/hooks/project";
 import { useAppLayoutStore } from "@/store";
 import { useChat } from "@ai-sdk/react";
 import { AssistantRuntimeProvider } from "@assistant-ui/react";
@@ -16,14 +18,28 @@ import { GenerateCodeAssistantToolUI } from "./tools/generate-code-tool";
 const MIN_SIZE = 36;
 const MAX_SIZE = 100;
 
+const queryClient = getQueryClient();
 export const Assistant = () => {
   const panelRef = useRef<ImperativePanelHandle>(null);
   const { isAiChatOpen, setIsAiChatOpen } = useAppLayoutStore();
+
   const chat = useChat({
     api: "/api/chat",
+    onFinish(message) {
+      const isNewCodeGenerated = message.parts?.some(
+        (part) =>
+          part.type === "tool-invocation" &&
+          part.toolInvocation.toolName === "generateCode"
+      );
+      if (isNewCodeGenerated) {
+        queryClient.invalidateQueries({
+          queryKey: [PROJECT_KEYS.GET_PROJECT_FILES],
+        });
+      }
+    },
   });
 
-  const runtime = useVercelUseChatRuntime(chat); 
+  const runtime = useVercelUseChatRuntime(chat);
 
   const toggleChat = () => {
     setIsAiChatOpen(!isAiChatOpen);

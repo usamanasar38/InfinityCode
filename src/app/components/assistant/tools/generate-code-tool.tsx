@@ -6,7 +6,9 @@ import {
 } from "@/components/ui/accordion";
 import { CodeBlock } from "@/components/ui/code-block";
 import { GenerateCodeToolSchemaType } from "@/schemas/tools";
-import { makeAssistantToolUI } from "@assistant-ui/react";
+import {
+  makeAssistantToolUI
+} from "@assistant-ui/react";
 import { LoaderCircleIcon } from "lucide-react";
 
 export const GenerateCodeAssistantToolUI = makeAssistantToolUI<
@@ -14,7 +16,7 @@ export const GenerateCodeAssistantToolUI = makeAssistantToolUI<
   string
 >({
   toolName: "generateCode",
-  render: ({ args, status }) => {
+  render: ({ args, status, ...rest }) => {
     const isRunning =
       status.type === "running" || status.type === "requires-action";
     if (status.type === "incomplete" && status.error) {
@@ -25,10 +27,12 @@ export const GenerateCodeAssistantToolUI = makeAssistantToolUI<
     }
 
     if (isRunning) {
-      return (<div className="w-full text-muted-foreground outline-hidden flex cursor-pointer items-center justify-start py-1.5 gap-1.5 px-3 transition-colors">
-        <LoaderCircleIcon className="animate-spin !rotate-0 size-4" />{" "}
-        Generating file...
-      </div>);
+      return (
+        <div className="w-full text-muted-foreground outline-hidden flex cursor-pointer items-center justify-start py-1.5 gap-1.5 px-3 transition-colors">
+          <LoaderCircleIcon className="animate-spin !rotate-0 size-4" />{" "}
+          Generating file...
+        </div>
+      );
     }
 
     return (

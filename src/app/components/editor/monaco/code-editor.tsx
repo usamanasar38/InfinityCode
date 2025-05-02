@@ -68,7 +68,7 @@ export const CodeEditor = () => {
                 type="button"
                 variant="ghost"
                 onClick={toggleChat}
-                className="size-6 text-sm rounded-md"
+                className="h-6 text-sm rounded-md"
               >
                 <OpenAI />
                 {isAiChatOpen ? <ChevronsDownIcon /> : <ChevronsUpIcon />}
