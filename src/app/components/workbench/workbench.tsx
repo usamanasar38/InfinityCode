@@ -63,8 +63,8 @@ export const Workbench = () => {
               />
               <Label htmlFor="advance-mode">Advance Mode</Label>
             </div> */}
-            <Button variant="ghost" size="icon" onClick={toggleRuntimeWindow}>
-              {isRuntimeOpen ? <ChevronsRightIcon /> : <ChevronsLeftIcon />}
+            <Button variant="ghost" className="text-primary" onClick={toggleRuntimeWindow}>
+              Runtime CLI{isRuntimeOpen ? <ChevronsRightIcon /> : <ChevronsLeftIcon />}
             </Button>
           </div>
         </div>

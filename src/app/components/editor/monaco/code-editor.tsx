@@ -70,7 +70,7 @@ export const CodeEditor = () => {
                 onClick={toggleChat}
                 className="h-6 text-sm rounded-md"
               >
-                <OpenAI />
+                ChatGPT <OpenAI />
                 {isAiChatOpen ? <ChevronsDownIcon /> : <ChevronsUpIcon />}
               </Button>
             </div>
