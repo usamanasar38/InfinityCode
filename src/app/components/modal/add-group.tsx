@@ -65,7 +65,7 @@ export function AddGroupModal() {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogTrigger asChild>
-        <Button variant="outline" className="text-primary">
+        <Button variant="outline" className="text-primary border-primary dark:border-primary">
           <PlusIcon /> Group
         </Button>
       </DialogTrigger>

@@ -43,7 +43,7 @@ export const Workbench = () => {
       <Tabs defaultValue="code" className="flex h-full flex-col">
         <div className="@container bg-background/95 text-foreground flex flex-row items-center justify-between border-b px-2 py-2 md:px-4">
           <div className="flex items-center w-full justify-end space-x-1 md:space-x-2">
-            <Button variant="outline" className="text-primary" onClick={runProjectBuildCommand}>
+            <Button variant="outline" className="text-primary border-primary dark:border-primary" onClick={runProjectBuildCommand}>
               {!isProjectBuildInProgress && (
                 <>
                   <PlayIcon /> Deploy
