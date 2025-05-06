@@ -1,6 +1,6 @@
 "use client"
 
-import { ChevronRight, type LucideIcon } from "lucide-react"
+import { ChevronRightIcon, type LucideIcon } from "lucide-react"
 
 import {
   Collapsible,
@@ -51,13 +51,13 @@ export function NavPlatforms({
               <CollapsibleTrigger asChild>
                 <SidebarMenuButton className="text-primary font-bold" tooltip={platform.name}>
                   <span>{platform.name}</span>
-                  <ChevronRight className="ml-auto transition-transform duration-200 group-data-[state=open]/collapsible:rotate-90" />
+                  <ChevronRightIcon className="ml-auto transition-transform duration-200 group-data-[state=open]/collapsible:rotate-90" />
                 </SidebarMenuButton>
               </CollapsibleTrigger>
               <CollapsibleContent>
                 <SidebarMenuSub>
                   {instancesQuery.data?.filter(instance => instance.platformId === platform.id).map((instance) => (
-                    <SidebarMenuSubItem key={instance.name}>
+                    <SidebarMenuSubItem key={instance.id}>
                       <SidebarMenuSubButton asChild>
                         <a href="#">
                           <span>{instance.name}</span>
